@@ -1,0 +1,135 @@
+/* ===================================== */
+/* === Estilos Generales y del Cuerpo === */
+/* ===================================== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.navbar {
+    background-color: #1e1e2f !important;
+}
+
+.footer {
+    background-color: #1e1e2f;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+/* ===================================== */
+/* ==== Estilos de Secciones Principales ==== */
+/* ===================================== */
+
+.hero-section {
+    background: linear-gradient(135deg, #1e1e2f, #2a2a3b);
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-medrano {
+    background: linear-gradient(135deg, rgba(30, 30, 47, 0.8), rgba(42, 42, 59, 0.8)), url('https://via.placeholder.com/1920x1080') no-repeat center center;
+    background-size: cover;
+    height: 80vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* ===================================== */
+/* ========= Estilos de las Tarjetas ========= */
+/* ===================================== */
+
+.card {
+    background-color: #2a2a3b;
+    color: white;
+    border: none;
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(138, 43, 226, 0.4);
+}
+
+.card-title {
+    color: #c084fc;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link:hover .card-img-top {
+    transform: scale(1.03);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* ===================================== */
+/* ======= Estilos de los Formularios ======== */
+/* ===================================== */
+
+.contact-container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #1e1e2f;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #8a2be2;
+}
+
+.contact-container h2 {
+    color: #c084fc;
+}
+
+.contact-container input,
+.contact-container textarea {
+    background-color: #2a2a3b;
+    color: #ffffff;
+    border: none;
+}
+
+.contact-container button {
+    background-color: #8a2be2;
+    transition: background 0.3s ease;
+}
+
+.contact-container button:hover {
+    background-color: #a855f7;
+}
+
+/* ===================================== */
+/* ========= Estilos de Tablas y Botones ========= */
+/* ===================================== */
+
+.btn-primary, .btn-light {
+    background-color: #8a2be2;
+    border-color: #8a2be2;
+    color: white !important;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover, .btn-light:hover {
+    background-color: #a855f7;
+    border-color: #a855f7;
+}
+
+.table {
+    background-color: #2a2a3b;
+    color: white;
+}
+
+.table thead {
+    background-color: #1e1e2f !important;
+    color: white !important;
+}

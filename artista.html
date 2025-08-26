@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel Medrano - Artista Principal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Manuel Medrano</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="artista.html">Biografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#musica">Música</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#conciertos">Conciertos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-medrano" style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/img/manuelm-0.avif') no-repeat center center;">
+        <div class="container">
+            <h1 class="display-1 fw-bold">Manuel Medrano</h1>
+            <p class="lead">Un viaje a través del pop, el rock y el soul.</p>
+            <a href="#musica" class="btn btn-primary btn-lg mt-3">Escuchar ahora</a>
+        </div>
+    </header>
+
+    <section id="biografia" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="assets/img/manuelm-0.avif" class="img-fluid rounded shadow" alt="Manuel Medrano">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="display-5">El Artista</h2>
+                    <p class="lead text-muted">Manuel Medrano es un cantautor colombiano, ganador de dos Latin Grammys, conocido por su estilo romántico y su fusión de géneros. Su música ha conquistado corazones en toda Latinoamérica.</p>
+                    <p>Con éxitos como "Bajo el Agua" y "Una y Otra Vez", ha demostrado ser una de las voces más destacadas de su generación. Su carrera está marcada por letras profundas y melodías que invitan a la introspección.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <hr class="text-white">
+
+    <section id="musica" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Discografía</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <a href="https://open.spotify.com/intl-es/album/3XeEBV0owMhwHmyLfaMxwg" target="_blank" class="card-link">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="assets/img/manuelm-1.jfif" class="card-img-top" alt="Manuel Medrano - Álbum">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Manuel Medrano (2015)</h5>
+                                <p class="card-text text-muted">El álbum debut que lo catapultó a la fama, con éxitos inconfundibles.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="https://open.spotify.com/intl-es/album/4DiqVS0SU6o0jrgRMbfqxi" target="_blank" class="card-link">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="assets/img/manuelm-2.jfif" class="card-img-top" alt="Eterno - Álbum">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Eterno (2021)</h5>
+                                <p class="card-text text-muted">Un trabajo más maduro que explora nuevas sonoridades.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="https://open.spotify.com/intl-es/track/0QbvqAtaQBivYtef7lZYw2" class="card-link">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="assets/img/manuelm-3.jfif" class="card-img-top" alt="PERFECTO - Álbum">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">PERFECTO</h5>
+                                <p class="card-text text-muted">Mantente al tanto de sus nuevos lanzamientos.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="text-white">
+
+    <section id="conciertos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Próximos Conciertos</h2>
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="bg-dark text-white">
+                        <tr>
+                            <th scope="col">Fecha</th>
+                            <th scope="col">Ciudad</th>
+                            <th scope="col">Lugar</th>
+                            <th scope="col">Entradas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>15 de septiembre de 2025</td>
+                            <td>Bogotá, Colombia</td>
+                            <td>Teatro Jorge Eliécer Gaitán</td>
+                            <td><a href="#" class="btn btn-primary btn-sm">Comprar</a></td>
+                        </tr>
+                        <tr>
+                            <td>22 de octubre de 2025</td>
+                            <td>Ciudad de México, México</td>
+                            <td>Teatro Metropolitan</td>
+                            <td><a href="#" class="btn btn-primary btn-sm">Comprar</a></td>
+                        </tr>
+                        <tr>
+                            <td>10 de noviembre de 2025</td>
+                            <td>Buenos Aires, Argentina</td>
+                            <td>Luna Park</td>
+                            <td><a href="#" class="btn btn-primary btn-sm">Comprar</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3 footer">
+        <div class="container">
+            <p>© 2025 Manuel Medrano Fan Page.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>
